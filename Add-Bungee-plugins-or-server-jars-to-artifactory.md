@@ -1,4 +1,4 @@
-We have not been able to automize the upload of Flamecord/Paper jars or Bungeecord plugins to the artifactory, so this have to be done manually.
+We have not been able to automatize the upload of Flamecord/Paper jars or Bungeecord plugins to the artifactory, so this have to be done manually.
 
 Log into https://artifactory.theflyingbirds.net/
 - Click "Upload" panel in the side
