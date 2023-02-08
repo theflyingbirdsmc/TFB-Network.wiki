@@ -1,7 +1,38 @@
 What ranks are on TFB
 
-
-| TFB Ranks | ![image](https://user-images.githubusercontent.com/6181362/217616632-0ffe2f63-907d-40f2-9546-98c575456a11.png)  |
-| --- | --- |
-| Chat/Tab  | ![image](https://prnt.sc/g8nHNE7rWQc6) |
-| Content Cell  | Content Cell  |
+<table>
+  <tr>
+    <th>TFB Ranks</th>
+    <th>Budgie</th>
+    <th>Colibri</th>
+    <th>Phoenix</th>
+  </tr>
+  <tr>
+    <td>Nick Colors</td>
+    <td>Fuglen</td>
+    <td>Fuglen</td>
+    <td>Fuglen</td>
+  </tr>
+  <tr>
+    <td>February</td>
+    <td>$80</td>
+    <td>$80</td>
+    <td>$80</td>
+  </tr>
+</table>
+  <details><summary>Creative</summary>
+    <table>
+      <tr>
+        <th>TFB Ranks</th>
+        <th>Budgie</th>
+        <th>Colibri</th>
+        <th>Phoenix</th>
+      </tr>
+      <tr>
+        <td>February</td>
+        <td>$80</td>
+        <td>$80</td>
+        <td>$80</td>
+      </tr>
+    </table>
+  </details>
