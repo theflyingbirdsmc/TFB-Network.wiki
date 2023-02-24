@@ -7,4 +7,4 @@ Using the command
 
 `pkill -f 'java -jar'` 
 
-We can kill all process that's running java.
+We can kill all process that's running java, and you should be able to start the servers agian.
