@@ -5,15 +5,6 @@ The problem:
 
 Using the command 
 
-`ps -A | grep java` 
+`pkill -f 'java -jar'` 
 
-We can find all process that's running java.
-
-The result should look something like this 
-
-![image](https://user-images.githubusercontent.com/6181362/217888525-4f1850a6-ea1c-48fa-9698-398dc756cc30.png)
-
-To kill a process with the Process ID "2077" we do
-`kill -9 2077`
-
-(Repeat for multiple servers)
+We can kill all process that's running java.
