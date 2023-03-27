@@ -5,6 +5,6 @@ The problem:
 
 Using the command 
 
-`pkill -f 'java -jar'` 
+`killall -9 java` 
 
 We can kill all process that's running java, and you should be able to start the servers agian.
