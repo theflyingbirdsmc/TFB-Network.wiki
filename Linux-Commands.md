@@ -1,5 +1,7 @@
 # Coder database issues
-If plugins are unable to connect to the database or similar, make sure the database is running with the command `sudo service mariadb start`  
+If plugins are unable to connect to the database or similar, make sure the database is running with the command  
+`sudo service mariadb start`  
+  
 Make sure plugins have their databases with this command  
 `sudo mysql -u root < /home/Fuglen/TFB-Network/.devcontainer/init.sql`
 
