@@ -1,3 +1,9 @@
+# Coder port forwarding
+Authenticate with Coder with this command in a terminal `coder login coder.theflyingbirds.net` and paste the token back into the terminal.
+
+Open the Minecraft default port with this command in a terminal `coder port-forward myworkspace --udp 25565:25565`.  
+Currently public port forwarding is not supported, we cannot join eachothers workspaces.
+
 # How do you kill a server that's using your port so you can't re-open the server?
 The problem: 
 
