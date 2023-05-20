@@ -1,4 +1,6 @@
 # Coder database issues
+Note: Don't forget to close your servers before this ;)
+
 If plugins are unable to connect to the database or similar, make sure the database is running with the command  
 `sudo service mariadb start`  
   
