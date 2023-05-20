@@ -1,11 +1,8 @@
 # Coder database issues
 Note: Don't forget to close your servers before this ;)
 
-If plugins are unable to connect to the database or similar, make sure the database is running with the command  
-`sudo service mariadb start`  
-  
-Make sure plugins have their databases with this command  
-`sudo mysql -u root < /home/Fuglen/TFB-Network/.devcontainer/init.sql`
+If plugins are unable to connect to the database or similar, make sure the database is OK with this command  
+`sudo service mariadb start && sudo mysql -u root < /home/Fuglen/TFB-Network/.devcontainer/init.sql`  
 
 # Coder port forwarding
 Authenticate with Coder with this command in a terminal `coder login coder.theflyingbirds.net` and paste the token back into the terminal.
